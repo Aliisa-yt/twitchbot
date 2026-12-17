@@ -627,15 +627,15 @@ wheels = [
 
 [[package]]
 name = "google-cloud-core"
-version = "2.8.0"
+version = "2.9.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core" },
     { name = "google-auth" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/55/71/d6081acadf55d4233271c39860f0d140ef61fbdb4bceb2075e9c2905d947/google_cloud_core-2.8.0.tar.gz", hash = "sha256:365f8e4518ae81c8101b8dea5fc1c32a960badedb8b511f19db2843cbbd285d2", size = 36605, upload-time = "2026-09-29T19:25:59.275Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/24/ef/bfeba5c01ed5cff4b768c98f1911fa568eaef15ef5785813123ce67d71ff/google_cloud_core-2.9.2.tar.gz", hash = "sha256:e89f2fc35ceae247803940c17fec20ee447a270f4f945a1d44c708c392adf49b", size = 47203, upload-time = "2026-12-15T19:27:25.491Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/12/ed/1b09640a565e5d34d4e517463f65a67a11f9dcdeb6b6e8220f2d06aaf489/google_cloud_core-2.8.0-py3-none-any.whl", hash = "sha256:e235b0952f7ffe7b9c71a4cf96b506d9cfb557e22557c412f0df9b7068b5d007", size = 31048, upload-time = "2026-09-29T19:25:35.361Z" },
+    { url = "https://files.pythonhosted.org/packages/1c/76/bd3cf09cc3e5f82d2276fde7865b3c82ea3f1df90db8541429f08ba633b3/google_cloud_core-2.9.2-py3-none-any.whl", hash = "sha256:d4e66eff6820044cf239ee5782eaa3f21f39833fab8061c2ac811141efbbd23a", size = 36576, upload-time = "2026-12-15T19:27:06.735Z" },
 ]
 
 [[package]]
@@ -656,7 +656,7 @@ wheels = [
 
 [[package]]
 name = "google-cloud-translate"
-version = "3.28.0"
+version = "3.29.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "google-api-core", extra = ["grpc"] },
@@ -667,9 +667,9 @@ dependencies = [
     { name = "proto-plus" },
     { name = "protobuf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/43/5b/83bef78d3fb23615694da66b140d15c7a2e94b8b7065aba5edc23fd18f2b/google_cloud_translate-3.28.0.tar.gz", hash = "sha256:e5f54346b802751d43f871fc7cd70468b98998308cc7568a480a36a5ef480c0d", size = 274313, upload-time = "2026-10-01T18:18:35.957Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3b/a9/52f9d52d706f312ab6e9335b1aaa225e0261fb9a6d922472504f26833f25/google_cloud_translate-3.29.0.tar.gz", hash = "sha256:559182e144fb09f32164844eb0670d721d442c67b4ffdcec9698042f9e964934", size = 275337, upload-time = "2026-12-10T18:43:52.23Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e0/f9/0d288824b6f8564c5ec215b868e48ef16471602d8f2130837a0f47820064/google_cloud_translate-3.28.0-py3-none-any.whl", hash = "sha256:458ae4a31f5dda5c3024f210ad18acd571b429b16e8aa114ebe2747c2d034698", size = 210361, upload-time = "2026-10-01T18:12:50.374Z" },
+    { url = "https://files.pythonhosted.org/packages/74/20/99d32042127032ba87556886ac24cb8af7f8bf38f7f697f3d4100c20e9c6/google_cloud_translate-3.29.0-py3-none-any.whl", hash = "sha256:2b7f5130d33cc56616f41da60c98868b2759aa1d3409168be886b44667e1258c", size = 210318, upload-time = "2026-12-10T18:43:34.308Z" },
 ]
 
 [[package]]
@@ -1386,14 +1386,14 @@ wheels = [
 
 [[package]]
 name = "pyinstaller-hooks-contrib"
-version = "2026.10"
+version = "2026.11"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "packaging" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/45/87/9a32062fb1296b43e866ec78313f887e12b09e6bc344c694647856bcd907/pyinstaller_hooks_contrib-2026.10.tar.gz", hash = "sha256:7e906c659522e592a1680f30f709ffb6333277141a695926aa7190592205c5e3", size = 181831, upload-time = "2026-11-10T00:20:01.695Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3f/e8/6b548b5b5a43e830406ba8bbcaffaa15e1488d4ea5f5abd774db96976d0b/pyinstaller_hooks_contrib-2026.11.tar.gz", hash = "sha256:f7e95f6fccc8a7120464fb3cd2bcaad8e89009665290cedb1e72231fc0314de8", size = 184537, upload-time = "2026-12-07T23:34:25.794Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/08/10/4a6d13adaa93d0bbcfea082a78965e970cae7a8bfa82ac1557a1dc8f1cba/pyinstaller_hooks_contrib-2026.10-py3-none-any.whl", hash = "sha256:dfc3cde20a7ce6c92e803016e66eed4b7050467e2c5f886a3745d89b258c6d6d", size = 463652, upload-time = "2026-11-10T00:20:00.335Z" },
+    { url = "https://files.pythonhosted.org/packages/7d/4b/999373355238e75063445b3ac917c03047a4e9ced0e9d470180553a0c250/pyinstaller_hooks_contrib-2026.11-py3-none-any.whl", hash = "sha256:20709535dc4e30d19b1767097ce622f40e12c3112b88d084a1289d01f1183f1b", size = 469359, upload-time = "2026-12-07T23:34:24.213Z" },
 ]
 
 [[package]]
@@ -1622,7 +1622,7 @@ requires-dist = [
     { name = "emoji", specifier = "==2.16.0" },
     { name = "google-api-python-client-stubs", specifier = "==1.40.0" },
     { name = "google-cloud-speech", specifier = "==2.41.0" },
-    { name = "google-cloud-translate", specifier = "==3.28.0" },
+    { name = "google-cloud-translate", specifier = "==3.29.0" },
     { name = "googletrans", specifier = "==4.0.2" },
     { name = "gtts", specifier = "==2.5.4" },
     { name = "mypy", marker = "extra == 'dev'", specifier = "==2.4.1" },
@@ -1630,7 +1630,7 @@ requires-dist = [
     { name = "numpy", specifier = "==2.5.5" },
     { name = "onnxruntime", specifier = "==1.32.0" },
     { name = "pyinstaller", marker = "extra == 'dev'", specifier = "==6.22.3" },
-    { name = "pyinstaller-hooks-contrib", marker = "extra == 'dev'", specifier = "==2026.10" },
+    { name = "pyinstaller-hooks-contrib", marker = "extra == 'dev'", specifier = "==2026.11" },
     { name = "pytest", marker = "extra == 'dev'", specifier = "==9.2.0" },
     { name = "pytest-asyncio", marker = "extra == 'dev'", specifier = "==1.5.0" },
     { name = "pywin32", marker = "sys_platform == 'win32'", specifier = "==312" },
@@ -1640,7 +1640,7 @@ requires-dist = [
     { name = "sounddevice", specifier = "==0.5.6" },
     { name = "soundfile", specifier = "==0.14.0" },
     { name = "testfixtures", marker = "extra == 'dev'", specifier = "==12.5.0" },
-    { name = "twitchio", extras = ["starlette"], specifier = "==3.3.2" },
+    { name = "twitchio", extras = ["starlette"], specifier = "==3.3.3" },
     { name = "types-cffi", specifier = "==2.1.0.20261122" },
     { name = "types-dataclasses-json", specifier = "==0.5.9" },
     { name = "types-grpcio", specifier = "==1.85.0.20261122" },
@@ -1658,14 +1658,14 @@ provides-extras = ["dev"]
 
 [[package]]
 name = "twitchio"
-version = "3.3.2"
+version = "3.3.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d7/32/a177d7769e5b5949e84dc2c693f13cd087106c3a8584b195ced652c9b834/twitchio-3.3.2.tar.gz", hash = "sha256:0d6da251fcc01d3fa6c3e6d44b18aa81509f8163893db3a9a2bee8ce74342dab", size = 260623, upload-time = "2026-08-04T18:24:02.81Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/31/c6/2cb605870c6bf8c47b16b565dca5f356a49d3619e481361690af01b8acbd/twitchio-3.3.3.tar.gz", hash = "sha256:5f0b5f6ffba3f7d6894c7439ef7fde2aeb8280d47a4b62f3c8e2d9ba929be6db", size = 260812, upload-time = "2026-12-13T06:22:12.027Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/88/31/d5623b8780dde7efc09eeaeba2bd037c5bde30fb170b6dd230159a81f003/twitchio-3.3.2-py3-none-any.whl", hash = "sha256:73de8d3e3cff0df6c134207188978bd4433dce7c5740676d99a5504be46caf5e", size = 335187, upload-time = "2026-08-04T18:24:01.116Z" },
+    { url = "https://files.pythonhosted.org/packages/90/4d/9f298eee5031f2239555899e9ca9b8d58d13aa83925cc52390c5121e1c20/twitchio-3.3.3-py3-none-any.whl", hash = "sha256:9c32aacb27c72879d2dc842cc07e23b0edf87db899bedbf9dfa38ff704fa9a5c", size = 335434, upload-time = "2026-12-13T06:22:10.553Z" },
 ]
 
 [package.optional-dependencies]
