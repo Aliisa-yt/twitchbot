@@ -12,7 +12,6 @@ dependencies = [
     "deepl==2.1.0",
     "emoji==2.16.0",
     "google-api-core==2.45.0",
-    "google-api-python-client-stubs==1.40.0",
     "google-cloud-speech==2.41.0",
     "google-cloud-translate==3.29.0",
     "gTTS==2.5.4",
