@@ -1564,7 +1564,7 @@ wheels = [
 
 [[package]]
 name = "twitchbot"
-version = "2026.11.2"
+version = "2026.12.19"
 source = { editable = "." }
 dependencies = [
     { name = "aiohttp" },
@@ -1621,7 +1621,7 @@ requires-dist = [
     { name = "dataclasses-json", specifier = "==0.6.7" },
     { name = "deepl", specifier = "==2.1.0" },
     { name = "emoji", specifier = "==2.16.0" },
-    { name = "google-api-core" },
+    { name = "google-api-core", specifier = "==2.45.0" },
     { name = "google-api-python-client-stubs", specifier = "==1.40.0" },
     { name = "google-cloud-speech", specifier = "==2.41.0" },
     { name = "google-cloud-translate", specifier = "==3.29.0" },
