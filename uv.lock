@@ -1511,18 +1511,6 @@ dependencies = [
     { name = "sounddevice" },
     { name = "soundfile" },
     { name = "twitchio" },
-    { name = "types-cffi" },
-    { name = "types-dataclasses-json" },
-    { name = "types-grpcio" },
-    { name = "types-grpcio-status" },
-    { name = "types-httplib2" },
-    { name = "types-pyasn1" },
-    { name = "types-pywin32", marker = "sys_platform == 'win32'" },
-    { name = "types-pyyaml" },
-    { name = "types-requests" },
-    { name = "types-setuptools" },
-    { name = "typing-extensions" },
-    { name = "typing-inspect" },
 ]
 
 [package.optional-dependencies]
@@ -1537,6 +1525,15 @@ dev = [
     { name = "pytest-asyncio" },
     { name = "ruff" },
     { name = "testfixtures" },
+    { name = "types-cffi" },
+    { name = "types-dataclasses-json" },
+    { name = "types-grpcio" },
+    { name = "types-grpcio-status" },
+    { name = "types-pyasn1" },
+    { name = "types-pywin32", marker = "sys_platform == 'win32'" },
+    { name = "types-pyyaml" },
+    { name = "types-requests" },
+    { name = "types-setuptools" },
 ]
 
 [package.metadata]
@@ -1570,18 +1567,15 @@ requires-dist = [
     { name = "soundfile", specifier = "==0.14.0" },
     { name = "testfixtures", marker = "extra == 'dev'", specifier = "==12.5.0" },
     { name = "twitchio", specifier = "==3.3.3" },
-    { name = "types-cffi", specifier = "==2.1.0.20261122" },
-    { name = "types-dataclasses-json", specifier = "==0.5.9" },
-    { name = "types-grpcio", specifier = "==1.85.0.20261122" },
-    { name = "types-grpcio-status", specifier = "==1.0.0.20260408" },
-    { name = "types-httplib2", specifier = "==0.32.1.20261204" },
-    { name = "types-pyasn1", specifier = "==0.6.0.20261113" },
-    { name = "types-pywin32", marker = "sys_platform == 'win32'", specifier = "==312.0.0.20261202" },
-    { name = "types-pyyaml", specifier = "==6.0.12.20261206" },
-    { name = "types-requests", specifier = "==2.33.0.20261030" },
-    { name = "types-setuptools", specifier = "==84.2.0.20261204" },
-    { name = "typing-extensions", specifier = "==4.16.0" },
-    { name = "typing-inspect", specifier = "==0.9.0" },
+    { name = "types-cffi", marker = "extra == 'dev'", specifier = "==2.1.0.20261122" },
+    { name = "types-dataclasses-json", marker = "extra == 'dev'", specifier = "==0.5.9" },
+    { name = "types-grpcio", marker = "extra == 'dev'", specifier = "==1.85.0.20261122" },
+    { name = "types-grpcio-status", marker = "extra == 'dev'", specifier = "==1.0.0.20260408" },
+    { name = "types-pyasn1", marker = "extra == 'dev'", specifier = "==0.6.0.20261113" },
+    { name = "types-pywin32", marker = "sys_platform == 'win32' and extra == 'dev'", specifier = "==312.0.0.20261202" },
+    { name = "types-pyyaml", marker = "extra == 'dev'", specifier = "==6.0.12.20261206" },
+    { name = "types-requests", marker = "extra == 'dev'", specifier = "==2.33.0.20261030" },
+    { name = "types-setuptools", marker = "extra == 'dev'", specifier = "==84.2.0.20261204" },
 ]
 provides-extras = ["dev"]
 
@@ -1637,15 +1631,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/fa/ff/a0270f7083f76167030dacc1eaa81f9424a450b1828733c7b7f1607e7d40/types_grpcio_status-1.0.0.20260408.tar.gz", hash = "sha256:8c8b5a5fd5e661488bb3dfb924fd3562892bae01b9a24e607a26bb0029f3fb71", size = 7092, upload-time = "2026-04-08T04:35:18.169Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/c4/b1/dcdd89efd40eb4a4c2458681a53faf057096db8e2b52a4f94f2bb935aef0/types_grpcio_status-1.0.0.20260408-py3-none-any.whl", hash = "sha256:5d421512b6a9ae5d0f84cde9c251394da5bd77ddc96e122221ac23c8e1ce3acf", size = 7859, upload-time = "2026-04-08T04:35:17.434Z" },
-]
-
-[[package]]
-name = "types-httplib2"
-version = "0.32.1.20261204"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/48/2e/df77a6ac2226b324e835a372e0ef0f0ca406afb5e8d058d295a4027b915d/types_httplib2-0.32.1.20261204.tar.gz", hash = "sha256:09bafca5783f58e11b15350b6cdda65c9c7e68ec5bc29fda96bb6645b7bdacd9", size = 12103, upload-time = "2026-12-04T02:38:02.651Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/8c/89/83551ffa5bdd09f85debf909e61b2771b32ecd87b83cabea4e4a67bd4b69/types_httplib2-0.32.1.20261204-py3-none-any.whl", hash = "sha256:c3ed2a71eefb0b7be1324ef9754e8ab1a9988951a57ea304ce458a66035c1d2e", size = 11519, upload-time = "2026-12-04T02:38:01.901Z" },
 ]
 
 [[package]]
