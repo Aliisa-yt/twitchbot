@@ -11,6 +11,7 @@ dependencies = [
     "dataclasses-json==0.6.7",
     "deepl==2.1.0",
     "emoji==2.16.0",
+    "google-api-core",
     "google-api-python-client-stubs==1.40.0",
     "google-cloud-speech==2.41.0",
     "google-cloud-translate==3.29.0",
