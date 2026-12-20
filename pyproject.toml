@@ -14,7 +14,7 @@ dependencies = [
     "google-api-core==2.45.0",
     "google-cloud-speech==2.41.0",
     "google-cloud-translate==3.29.0",
-    "grpcio==1.86.0",
+    "grpcio==1.86.1",
     "grpcio-status==1.86.0",
     "gTTS==2.5.4",
     "googletrans==4.0.2",
