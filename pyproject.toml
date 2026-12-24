@@ -45,7 +45,7 @@ dev = [
     "types-grpcio==1.86.1.20261217",
     "types-grpcio-status==1.0.0.20260408",
     "types-pyasn1==0.6.0.20261220",
-    "types-pywin32==312.0.0.20261215; platform_system == 'Windows'",
+    "types-pywin32==312.0.0.20261220; platform_system == 'Windows'",
     "types-PyYAML==6.0.12.20261220",
     "types-requests==2.33.0.20261030",
     "types-setuptools==84.2.0.20261204",
