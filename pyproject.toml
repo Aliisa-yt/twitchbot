@@ -30,7 +30,7 @@ dependencies = [
 
 [project.optional-dependencies]
 dev = [
-    "basedpyright>=1.40.2",
+    "basedpyright>=1.40.3",
     "coverage>=7.18.0",
     "mypy==2.5.0",
     "mypy_extensions==1.2.0",
