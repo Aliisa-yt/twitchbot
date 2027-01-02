@@ -18,7 +18,7 @@ dependencies = [
     "grpcio-status==1.86.1",
     "gTTS==2.5.4",
     "googletrans==4.0.2",
-    "numpy==2.5.5",
+    "numpy==2.6.0",
     "onnxruntime==1.32.0",
     "pywin32==312; platform_system == 'Windows'",
     "pywin32-ctypes==0.2.3; platform_system == 'Windows'",
