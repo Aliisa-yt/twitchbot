@@ -47,7 +47,7 @@ dev = [
     "types-pyasn1==0.6.0.20261226",
     "types-pywin32==312.0.0.20261224; platform_system == 'Windows'",
     "types-requests==2.33.0.20261030",
-    "types-setuptools==84.2.0.20261204",
+    "types-setuptools==84.2.0.20261229",
 ]
 
 [tool.setuptools]
